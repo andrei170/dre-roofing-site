@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
 <meta name="googlebot" content="noindex, nofollow">
 <title>Roofers in Bristol &amp; Yate | DRE Roofing Ltd | Free Quote in 24 Hours</title>
-<meta name="description" content="Family-run Bristol roofers since 2017. Pitched roofs, flat roofs, leadwork, chimneys and 24hr emergency repairs. FMB and Checkatrade approved, 10-year workmanship guarantee. Free quote within 24 hours.">
+<meta name="description" content="Bristol roofers since 2017. Pitched roofs, flat roofs, leadwork, chimneys and 24hr emergency repairs. FMB and Checkatrade approved. 10 year guarantee. Free quote back in 24 hours.">
 <meta name="theme-color" content="#151623">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,79 +20,92 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--ink);background:var(--white);line-height:1.62;-webkit-font-smoothing:antialiased}
-h1,h2,h3,.dsp{font-family:'Barlow Condensed','Inter',sans-serif;font-weight:800;line-height:1.06;letter-spacing:-.005em;text-transform:uppercase}
+body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--ink);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.dsp{font-family:'Barlow Condensed','Inter',sans-serif;font-weight:800;line-height:1.05;letter-spacing:-.005em;text-transform:uppercase}
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
 .eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-dk);margin-bottom:12px}
-.btn{display:inline-flex;align-items:center;gap:9px;font-weight:700;font-size:15.5px;padding:15px 28px;border-radius:6px;border:2px solid transparent;cursor:pointer;transition:.18s;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;gap:9px;font-weight:700;font-size:15.5px;padding:15px 28px;border-radius:6px;border:2px solid transparent;cursor:pointer;transition:.18s;white-space:nowrap;font-family:inherit}
 .btn-gold{background:var(--gold);color:var(--ink);border-color:var(--gold)}
 .btn-gold:hover{background:var(--gold-dk);border-color:var(--gold-dk)}
-.btn-out{background:transparent;color:var(--white);border-color:rgba(255,255,255,.55)}
-.btn-out:hover{background:var(--white);color:var(--ink);border-color:var(--white)}
 .btn-dark{background:var(--ink);color:var(--white);border-color:var(--ink)}
 .btn-dark:hover{background:var(--ink2)}
-section{padding:88px 0}
-.sec-head{max-width:760px;margin-bottom:46px}
-.sec-head h2{font-size:clamp(32px,4.6vw,50px);margin-bottom:14px}
+section{padding:80px 0}
+.sec-head{max-width:760px;margin-bottom:42px}
+.sec-head h2{font-size:clamp(32px,4.6vw,50px);margin-bottom:12px}
 .sec-head p{font-size:17.5px;color:var(--grey)}
 
 /* header */
 header{position:sticky;top:0;z-index:60;background:rgba(21,22,35,.97);backdrop-filter:blur(8px);border-bottom:1px solid rgba(228,182,45,.22)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:13px 0}
-.nav img{height:46px;width:auto}
-.nav ul{display:flex;gap:27px;list-style:none}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:12px 0}
+.nav img{height:44px;width:auto}
+.nav ul{display:flex;gap:26px;list-style:none}
 .nav ul a{color:rgba(255,255,255,.86);font-size:14.5px;font-weight:500;transition:.15s}
 .nav ul a:hover{color:var(--gold)}
-.nav-cta{display:flex;align-items:center;gap:14px}
-.nav-tel{color:var(--white);font-weight:700;font-size:17px;display:flex;align-items:center;gap:8px}
-.nav-tel span{color:var(--gold)}
-.burger{display:none;background:none;border:0;color:var(--white);font-size:28px;cursor:pointer}
-@media(max-width:980px){.nav ul{display:none}.nav-tel{display:none}}
+.nav-tel{color:var(--white);font-weight:700;font-size:18px;display:flex;align-items:center;gap:8px}
+.nav-tel .iconify{color:var(--gold)}
+@media(max-width:1040px){.nav ul{display:none}}
+@media(max-width:520px){.nav-tel{font-size:15px}}
 
-/* hero */
-.hero{position:relative;min-height:640px;display:flex;align-items:center;color:var(--white);overflow:hidden}
+/* HERO with form above the fold */
+.hero{position:relative;color:var(--white);overflow:hidden}
 .hero-bg{position:absolute;inset:0;background:url('https://www.dreroofingltd.com/images/dre-img-34.webp') center 40%/cover no-repeat}
-.hero-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(21,22,35,.94) 0%,rgba(21,22,35,.82) 46%,rgba(21,22,35,.42) 100%)}
-.hero-in{position:relative;z-index:2;padding:96px 0;max-width:730px}
-.hero h1{font-size:clamp(40px,6.4vw,72px);margin-bottom:20px}
+.hero-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(21,22,35,.95) 0%,rgba(21,22,35,.9) 52%,rgba(21,22,35,.62) 100%)}
+.hero-in{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:52px;align-items:center;padding:64px 0 72px}
+@media(max-width:940px){.hero-in{grid-template-columns:1fr;gap:34px;padding:44px 0 54px}}
+.hero h1{font-size:clamp(38px,5.6vw,64px);margin-bottom:16px}
 .hero h1 em{font-style:normal;color:var(--gold);display:block}
-.hero p.lede{font-size:19px;color:rgba(255,255,255,.9);max-width:580px;margin-bottom:32px}
-.hero-btns{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:34px}
-.hero-ticks{display:flex;gap:26px;flex-wrap:wrap;font-size:14.5px;font-weight:600}
-.hero-ticks div{display:flex;align-items:center;gap:8px;color:rgba(255,255,255,.92)}
-.hero-ticks .iconify{color:var(--gold);font-size:19px}
+.hero p.lede{font-size:18.5px;color:rgba(255,255,255,.9);max-width:520px;margin-bottom:26px}
+.hero-ticks{display:grid;gap:11px;margin-bottom:28px}
+.hero-ticks div{display:flex;align-items:center;gap:10px;color:rgba(255,255,255,.94);font-size:16px;font-weight:500}
+.hero-ticks .iconify{color:var(--gold);font-size:21px;flex-shrink:0}
+.hero-call{display:flex;align-items:center;gap:13px;flex-wrap:wrap;font-size:15px;color:rgba(255,255,255,.72)}
+.hero-call a{color:var(--white);font-weight:800;font-size:22px;display:flex;align-items:center;gap:8px}
+.hero-call a .iconify{color:var(--gold)}
+
+/* the opt-in card */
+.optin{background:var(--white);border-radius:14px;padding:28px 26px;box-shadow:0 18px 50px rgba(0,0,0,.4);color:var(--ink)}
+.optin h3{font-size:26px;margin-bottom:5px}
+.optin .osub{font-size:14.5px;color:var(--grey);margin-bottom:19px}
+.fld{margin-bottom:12px}
+.fld label{display:block;font-size:13px;font-weight:600;margin-bottom:5px}
+.fld input,.fld select,.fld textarea{width:100%;padding:12px 13px;border:1px solid var(--line);border-radius:6px;font-family:inherit;font-size:15.5px;background:var(--white);color:var(--ink)}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:0;border-color:var(--gold);box-shadow:0 0 0 3px rgba(228,182,45,.18)}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:420px){.frow{grid-template-columns:1fr}}
+.optin .btn{width:100%;justify-content:center;margin-top:6px;font-size:16.5px;padding:16px}
+.fnote{font-size:12.4px;color:var(--grey);text-align:center;margin-top:11px;line-height:1.45}
+.fok{display:none;background:rgba(228,182,45,.15);border:1px solid var(--gold);border-radius:8px;padding:15px;font-size:14.6px;font-weight:600;margin-top:14px}
 
 /* trust bar */
-.trust{background:var(--cream);border-bottom:1px solid var(--line);padding:26px 0}
-.trust-in{display:flex;align-items:center;justify-content:space-between;gap:34px;flex-wrap:wrap}
-.trust-logos{display:flex;align-items:center;gap:30px;flex-wrap:wrap}
-.trust-logos img{height:46px;width:auto;opacity:.88}
-.trust-txt{font-size:14px;color:var(--grey);font-weight:600;max-width:330px}
+.trust{background:var(--cream);border-bottom:1px solid var(--line);padding:24px 0}
+.trust-in{display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap}
+.trust-logos{display:flex;align-items:center;gap:28px;flex-wrap:wrap}
+.trust-logos img{height:44px;width:auto;opacity:.88}
+.trust-txt{font-size:14px;color:var(--grey);font-weight:600;max-width:340px}
 
 /* services */
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 @media(max-width:900px){.cards{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){.cards{grid-template-columns:1fr}}
-.card{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:30px 26px;transition:.2s}
+.card{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:28px 25px;transition:.2s}
 .card:hover{border-color:var(--gold);box-shadow:var(--shadow);transform:translateY(-3px)}
-.card .ic{width:52px;height:52px;border-radius:8px;background:rgba(228,182,45,.16);display:flex;align-items:center;justify-content:center;margin-bottom:17px}
-.card .ic .iconify{font-size:27px;color:var(--gold-dk)}
-.card h3{font-size:23px;margin-bottom:9px}
+.card .ic{width:50px;height:50px;border-radius:8px;background:rgba(228,182,45,.16);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.card .ic .iconify{font-size:26px;color:var(--gold-dk)}
+.card h3{font-size:23px;margin-bottom:8px}
 .card p{font-size:15.3px;color:var(--grey)}
 
 /* split */
-.split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
-@media(max-width:900px){.split{grid-template-columns:1fr;gap:36px}}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:58px;align-items:center}
+@media(max-width:900px){.split{grid-template-columns:1fr;gap:34px}}
 .split img{border-radius:10px;box-shadow:var(--shadow)}
-.split h2{font-size:clamp(30px,4.2vw,46px);margin-bottom:18px}
-.split p{color:var(--grey);font-size:16.5px;margin-bottom:16px}
-.ticks{list-style:none;margin:24px 0 30px}
-.ticks li{display:flex;gap:12px;align-items:flex-start;padding:9px 0;font-size:16px;font-weight:500}
+.split h2{font-size:clamp(30px,4.2vw,46px);margin-bottom:16px}
+.split p{color:var(--grey);font-size:16.5px;margin-bottom:14px}
+.ticks{list-style:none;margin:22px 0 28px}
+.ticks li{display:flex;gap:12px;align-items:flex-start;padding:8px 0;font-size:16px;font-weight:500}
 .ticks .iconify{color:var(--gold-dk);font-size:21px;flex-shrink:0;margin-top:2px}
 
-/* dark band */
 .dark{background:var(--ink);color:var(--white)}
 .dark .sec-head p{color:rgba(255,255,255,.72)}
 .dark .eyebrow{color:var(--gold)}
@@ -108,10 +121,10 @@ header{position:sticky;top:0;z-index:60;background:rgba(21,22,35,.97);backdrop-f
 /* reviews */
 .revs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 @media(max-width:900px){.revs{grid-template-columns:1fr}}
-.rev{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:28px 26px;display:flex;flex-direction:column}
-.stars{color:var(--gold);font-size:17px;letter-spacing:2px;margin-bottom:13px}
-.rev p{font-size:15.4px;color:var(--ink);flex:1;margin-bottom:16px}
-.rev .who{font-size:13.5px;color:var(--grey);font-weight:600;border-top:1px solid var(--line);padding-top:13px}
+.rev{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:26px 25px;display:flex;flex-direction:column}
+.stars{color:var(--gold);font-size:17px;letter-spacing:2px;margin-bottom:12px}
+.rev p{font-size:15.4px;color:var(--ink);flex:1;margin-bottom:15px}
+.rev .who{font-size:13.5px;color:var(--grey);font-weight:600;border-top:1px solid var(--line);padding-top:12px}
 
 /* areas */
 .area-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:8px}
@@ -122,46 +135,38 @@ header{position:sticky;top:0;z-index:60;background:rgba(21,22,35,.97);backdrop-f
 /* faq */
 .faq{max-width:840px;margin:0 auto}
 .q{border-bottom:1px solid var(--line)}
-.q button{width:100%;background:none;border:0;text-align:left;padding:22px 44px 22px 0;font-size:18px;font-weight:700;font-family:inherit;color:var(--ink);cursor:pointer;position:relative}
-.q button:after{content:"+";position:absolute;right:8px;top:19px;font-size:26px;color:var(--gold-dk);font-weight:400;transition:.2s}
+.q button{width:100%;background:none;border:0;text-align:left;padding:21px 44px 21px 0;font-size:18px;font-weight:700;font-family:inherit;color:var(--ink);cursor:pointer;position:relative}
+.q button:after{content:"+";position:absolute;right:8px;top:18px;font-size:26px;color:var(--gold-dk);font-weight:400;transition:.2s}
 .q.on button:after{transform:rotate(45deg)}
 .q .a{max-height:0;overflow:hidden;transition:max-height .3s ease}
-.q .a p{padding:0 0 22px;color:var(--grey);font-size:16px}
+.q .a p{padding:0 0 21px;color:var(--grey);font-size:16px}
 
-/* quote form */
+/* bottom quote */
 .quote{background:var(--cream)}
-.qgrid{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:start}
-@media(max-width:900px){.qgrid{grid-template-columns:1fr;gap:36px}}
-.qgrid h2{font-size:clamp(32px,4.4vw,48px);margin-bottom:16px}
-.qgrid .lede{font-size:17px;color:var(--grey);margin-bottom:26px}
+.qgrid{display:grid;grid-template-columns:1fr 1.05fr;gap:54px;align-items:start}
+@media(max-width:900px){.qgrid{grid-template-columns:1fr;gap:34px}}
+.qgrid h2{font-size:clamp(32px,4.4vw,48px);margin-bottom:14px}
+.qgrid .lede{font-size:17px;color:var(--grey);margin-bottom:24px}
 .qpts{list-style:none}
-.qpts li{display:flex;gap:13px;padding:11px 0;font-size:16px;font-weight:500;align-items:flex-start}
+.qpts li{display:flex;gap:13px;padding:10px 0;font-size:16px;font-weight:500;align-items:flex-start}
 .qpts .iconify{color:var(--gold-dk);font-size:22px;flex-shrink:0;margin-top:1px}
-form{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:32px;box-shadow:var(--shadow)}
-form h3{font-size:25px;margin-bottom:6px}
-form .fsub{font-size:14.5px;color:var(--grey);margin-bottom:22px}
-.fld{margin-bottom:15px}
-.fld label{display:block;font-size:13.5px;font-weight:600;margin-bottom:6px}
-.fld input,.fld select,.fld textarea{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:6px;font-family:inherit;font-size:15.5px;background:var(--white);color:var(--ink)}
-.fld input:focus,.fld select:focus,.fld textarea:focus{outline:0;border-color:var(--gold);box-shadow:0 0 0 3px rgba(228,182,45,.18)}
-.fld textarea{min-height:88px;resize:vertical}
-.frow{display:grid;grid-template-columns:1fr 1fr;gap:13px}
-@media(max-width:520px){.frow{grid-template-columns:1fr}}
-form .btn{width:100%;justify-content:center;margin-top:8px}
-.fnote{font-size:12.6px;color:var(--grey);text-align:center;margin-top:13px;line-height:1.5}
-.fok{display:none;background:rgba(228,182,45,.14);border:1px solid var(--gold);border-radius:8px;padding:16px;font-size:15px;font-weight:600;margin-top:16px}
+.qform{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:30px;box-shadow:var(--shadow)}
+.qform h3{font-size:25px;margin-bottom:5px}
+.qform .osub{font-size:14.5px;color:var(--grey);margin-bottom:20px}
+.qform .btn{width:100%;justify-content:center;margin-top:6px}
+.fld textarea{min-height:86px;resize:vertical}
 
 /* footer */
-footer{background:var(--ink);color:rgba(255,255,255,.72);padding:64px 0 26px;font-size:14.6px}
-.fgrid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.1fr;gap:40px;margin-bottom:44px}
-@media(max-width:900px){.fgrid{grid-template-columns:1fr 1fr;gap:32px}}
+footer{background:var(--ink);color:rgba(255,255,255,.72);padding:60px 0 24px;font-size:14.6px}
+.fgrid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.1fr;gap:38px;margin-bottom:40px}
+@media(max-width:900px){.fgrid{grid-template-columns:1fr 1fr;gap:30px}}
 @media(max-width:560px){.fgrid{grid-template-columns:1fr}}
-footer img{height:52px;margin-bottom:16px}
-footer h4{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;font-size:16px;letter-spacing:.09em;color:var(--white);margin-bottom:15px;font-weight:700}
+footer img{height:50px;margin-bottom:15px}
+footer h4{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;font-size:16px;letter-spacing:.09em;color:var(--white);margin-bottom:14px;font-weight:700}
 footer ul{list-style:none}
 footer li{padding:5px 0}
 footer a:hover{color:var(--gold)}
-.fbot{border-top:1px solid rgba(255,255,255,.12);padding-top:22px;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:13px;color:rgba(255,255,255,.5)}
+.fbot{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:13px;color:rgba(255,255,255,.5)}
 
 /* sticky mobile bar */
 .mbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:70;background:var(--ink);border-top:1px solid rgba(228,182,45,.3);padding:9px 12px;gap:9px}
@@ -170,13 +175,12 @@ footer a:hover{color:var(--gold)}
 .mbar .w{background:#25D366;color:#fff}
 @media(max-width:820px){.mbar{display:flex}body{padding-bottom:74px}}
 
-/* demo ribbon */
-.ribbon{background:var(--gold);color:var(--ink);text-align:center;font-size:13.2px;font-weight:700;padding:9px 16px;letter-spacing:.02em}
+.ribbon{background:var(--gold);color:var(--ink);text-align:center;font-size:13.2px;font-weight:700;padding:9px 16px}
 </style>
 </head>
 <body>
 
-<div class="ribbon">Concept demo built for DRE Roofing Ltd by AG1 Consulting. Not a live site. Photos, reviews and details taken from dreroofingltd.com.</div>
+<div class="ribbon">Concept demo built for DRE Roofing Ltd by AG1 Consulting. Not a live site. Photos and reviews taken from dreroofingltd.com.</div>
 
 <header>
   <div class="wrap nav">
@@ -189,27 +193,54 @@ footer a:hover{color:var(--gold)}
       <li><a href="#areas">Areas</a></li>
       <li><a href="#faq">FAQs</a></li>
     </ul>
-    <div class="nav-cta">
-      <a class="nav-tel" href="tel:07399430178"><span class="iconify" data-icon="mdi:phone"></span>07399 430178</a>
-      <a class="btn btn-gold" href="#quote">Get My Free Quote</a>
-    </div>
+    <a class="nav-tel" href="tel:07399430178"><span class="iconify" data-icon="mdi:phone"></span>07399 430178</a>
   </div>
 </header>
 
 <div class="hero" id="top">
   <div class="hero-bg"></div>
   <div class="wrap hero-in">
-    <div class="eyebrow" style="color:var(--gold)">Bristol &amp; Yate &middot; Family run since 2017</div>
-    <h1>Your roof sorted properly.<em>First time.</em></h1>
-    <p class="lede">Pitched roofs, flat roofs, leadwork, chimneys and emergency repairs across Bristol and Yate. Every job backed by a 10-year workmanship guarantee.</p>
-    <div class="hero-btns">
-      <a class="btn btn-gold" href="#quote"><span class="iconify" data-icon="mdi:clipboard-text-outline"></span>Get My Free Quote</a>
-      <a class="btn btn-out" href="tel:07399430178"><span class="iconify" data-icon="mdi:phone"></span>Call 07399 430178</a>
+    <div>
+      <div class="eyebrow" style="color:var(--gold)">Bristol &amp; Yate &middot; Family run since 2017</div>
+      <h1>Roof leaking?<em>We'll be straight with you.</em></h1>
+      <p class="lede">Some roofs need doing. Plenty just need fixing. We'll tell you which one you've got, and we won't sell you a new roof you don't need.</p>
+      <div class="hero-ticks">
+        <div><span class="iconify" data-icon="mdi:shield-check"></span>10 year guarantee on our work</div>
+        <div><span class="iconify" data-icon="mdi:clock-fast"></span>Written price back inside 24 hours</div>
+        <div><span class="iconify" data-icon="mdi:alarm-light-outline"></span>Out same day if it's coming through</div>
+      </div>
+      <div class="hero-call">
+        <span>Or just ring us:</span>
+        <a href="tel:07399430178"><span class="iconify" data-icon="mdi:phone"></span>07399 430178</a>
+      </div>
     </div>
-    <div class="hero-ticks">
-      <div><span class="iconify" data-icon="mdi:shield-check"></span>10-year workmanship guarantee</div>
-      <div><span class="iconify" data-icon="mdi:clock-fast"></span>Quote back within 24 hours</div>
-      <div><span class="iconify" data-icon="mdi:alarm-light-outline"></span>24hr emergency call-outs</div>
+
+    <div class="optin">
+      <h3>Get a price</h3>
+      <div class="osub">Takes 30 seconds. We'll come back to you inside 24 hours.</div>
+      <form id="heroform" novalidate>
+        <div class="frow">
+          <div class="fld"><label for="hn">Name</label><input id="hn" type="text" required placeholder="Jane Smith"></div>
+          <div class="fld"><label for="hp">Phone</label><input id="hp" type="tel" required placeholder="07000 000000"></div>
+        </div>
+        <div class="frow">
+          <div class="fld"><label for="hpc">Postcode</label><input id="hpc" type="text" required placeholder="BS15"></div>
+          <div class="fld"><label for="hj">What's up?</label>
+            <select id="hj">
+              <option>It's leaking</option>
+              <option>Tiles off / storm damage</option>
+              <option>Need a whole new roof</option>
+              <option>Flat roof</option>
+              <option>Chimney or leadwork</option>
+              <option>Gutters, fascias, soffits</option>
+              <option>Not sure, need a look</option>
+            </select>
+          </div>
+        </div>
+        <button class="btn btn-gold" type="submit"><span class="iconify" data-icon="mdi:send"></span>Send It Over</button>
+        <div class="fok" id="hok">Got it. On the live site this pings Ash's phone as a text straight away, and you'd get a message back confirming we've had it.</div>
+        <div class="fnote">Demo form. Nothing is sent or stored.</div>
+      </form>
     </div>
   </div>
 </div>
@@ -222,7 +253,7 @@ footer a:hover{color:var(--gold)}
       <img src="https://www.dreroofingltd.com/images/sig.webp" alt="SIG Roofing">
       <img src="https://www.dreroofingltd.com/images/matrix.webp" alt="Matrix">
     </div>
-    <div class="trust-txt">FMB and Checkatrade approved. Fully insured for employer and public liability. All trades in house, no subcontractors.</div>
+    <div class="trust-txt">FMB and Checkatrade approved. Fully insured. Our own lads on every job, no subbies.</div>
   </div>
 </div>
 
@@ -230,39 +261,39 @@ footer a:hover{color:var(--gold)}
   <div class="wrap">
     <div class="sec-head">
       <div class="eyebrow">What we do</div>
-      <h2>Every part of the roof, one team</h2>
-      <p>Sixty years of combined experience across the trade. Whether it is a slipped tile or a full re-roof, the same team quotes it, does it and stands behind it.</p>
+      <h2>All of it, and all of it ourselves</h2>
+      <p>Sixty years between the team. The bloke who prices your job is the bloke who turns up to do it.</p>
     </div>
     <div class="cards">
       <div class="card">
         <div class="ic"><span class="iconify" data-icon="mdi:home-roof"></span></div>
         <h3>Pitched Roofs</h3>
-        <p>New pitched roofs, full re-roofs and tile replacement in slate, clay and concrete. Stripped, felted, battened and tiled to last.</p>
+        <p>New roofs, full strip and re-tile, or just the tiles that have gone. Slate, clay, concrete. Felted, battened and tiled the way it should be.</p>
       </div>
       <div class="card">
         <div class="ic"><span class="iconify" data-icon="mdi:view-quilt-outline"></span></div>
         <h3>Flat Roofs</h3>
-        <p>New flat roofs in single ply, fibreglass and rubber. Our team trains regularly on the latest systems so the detailing is right.</p>
+        <p>Single ply, fibreglass and rubber. We get the lads trained on the new systems every year, because flat roofs fail at the detailing.</p>
       </div>
       <div class="card">
         <div class="ic"><span class="iconify" data-icon="mdi:alarm-light-outline"></span></div>
         <h3>Emergency Repairs</h3>
-        <p>24-hour call-outs for leaks, storm damage and slipped tiles. We make it watertight first, then talk about the permanent fix.</p>
+        <p>Leaks, storm damage, tiles off in the night. We get it watertight first. The proper fix gets sorted after, when you're not mopping up.</p>
       </div>
       <div class="card">
         <div class="ic"><span class="iconify" data-icon="mdi:fireplace-off"></span></div>
         <h3>Chimneys &amp; Leadwork</h3>
-        <p>Repointing, rebuilds, removals and full lead welding. Proper leadwork is where most roof leaks are actually won or lost.</p>
+        <p>Repointing, rebuilds, taking them down, and proper lead welding. Most leaks people blame on tiles are actually the leadwork.</p>
       </div>
       <div class="card">
         <div class="ic"><span class="iconify" data-icon="mdi:water-off-outline"></span></div>
-        <h3>Leak Diagnosis</h3>
-        <p>A leak is rarely where the stain is. We find the actual source, tell you what it needs, and price the honest option not the biggest one.</p>
+        <h3>Finding The Leak</h3>
+        <p>The stain on your ceiling is almost never under the hole. We find where it's actually getting in, then price the fix it needs.</p>
       </div>
       <div class="card">
         <div class="ic"><span class="iconify" data-icon="mdi:gutter-downpipe"></span></div>
-        <h3>Fascias &amp; Soffits</h3>
-        <p>Guttering, fascias, soffits and bargeboards replaced while the scaffold is already up. Cheaper now than as a separate job later.</p>
+        <h3>Gutters &amp; Fascias</h3>
+        <p>Guttering, fascias, soffits, bargeboards. Worth doing while the scaffold's up. Costs a lot more as its own job later.</p>
       </div>
     </div>
   </div>
@@ -272,17 +303,18 @@ footer a:hover{color:var(--gold)}
   <div class="wrap split">
     <img src="https://www.dreroofingltd.com/images/scaffolding-around-roof.webp" alt="DRE Roofing scaffolding on a Bristol property">
     <div>
-      <div class="eyebrow">Why homeowners pick DRE</div>
-      <h2>A family firm that turns up when it says it will</h2>
-      <p>DRE Roofing has been working on Bristol and Yate roofs since 2017. Ash and the team quote the job clearly, start when agreed, and clean up before they leave. That is most of what people actually want from a roofer.</p>
+      <div class="eyebrow">Why people use us</div>
+      <h2>We turn up when we say we will</h2>
+      <p>We've been on Bristol and Yate roofs since 2017. Ash prices it, tells you what it needs, starts when he said he would, and takes the mess with him.</p>
+      <p>That shouldn't be worth mentioning. Ask around and you'll find out why it is.</p>
       <ul class="ticks">
-        <li><span class="iconify" data-icon="mdi:shield-check"></span><span><b>10-year workmanship guarantee</b> as standard on every job we complete.</span></li>
-        <li><span class="iconify" data-icon="mdi:account-hard-hat"></span><span><b>All trades in house.</b> No subcontractors passing your job around.</span></li>
-        <li><span class="iconify" data-icon="mdi:file-document-check-outline"></span><span><b>Fixed written quotes.</b> The price we quote is the price you pay.</span></li>
-        <li><span class="iconify" data-icon="mdi:certificate-outline"></span><span><b>FMB and Checkatrade approved,</b> fully insured, health and safety trained.</span></li>
-        <li><span class="iconify" data-icon="mdi:credit-card-outline"></span><span><b>Finance available</b> through Ideal4Finance so a big job can be spread out.</span></li>
+        <li><span class="iconify" data-icon="mdi:shield-check"></span><span><b>10 year guarantee</b> on every job we finish.</span></li>
+        <li><span class="iconify" data-icon="mdi:account-hard-hat"></span><span><b>Our own lads.</b> Nobody subs your job out to whoever's free.</span></li>
+        <li><span class="iconify" data-icon="mdi:file-document-check-outline"></span><span><b>The price is the price.</b> Written down, and that's what you pay.</span></li>
+        <li><span class="iconify" data-icon="mdi:certificate-outline"></span><span><b>FMB and Checkatrade approved,</b> fully insured, all of it above board.</span></li>
+        <li><span class="iconify" data-icon="mdi:credit-card-outline"></span><span><b>Finance if you need it,</b> through Ideal4Finance, so a big job can go monthly.</span></li>
       </ul>
-      <a class="btn btn-dark" href="#quote"><span class="iconify" data-icon="mdi:clipboard-text-outline"></span>Get My Free Quote</a>
+      <a class="btn btn-dark" href="#quote"><span class="iconify" data-icon="mdi:clipboard-text-outline"></span>Get A Price</a>
     </div>
   </div>
 </section>
@@ -291,18 +323,18 @@ footer a:hover{color:var(--gold)}
   <div class="wrap">
     <div class="sec-head">
       <div class="eyebrow">Recent work</div>
-      <h2>Real roofs, real jobs</h2>
-      <p>Every photo below is a job completed by the DRE team across Bristol, Yate and the surrounding villages.</p>
+      <h2>Roofs we've done</h2>
+      <p>All ours, all around Bristol, Yate and the villages.</p>
     </div>
     <div class="gal">
-      <figure><img loading="lazy" src="https://www.dreroofingltd.com/images/brown-tiles.webp" alt="New brown tiled pitched roof"><figcaption>Full re-roof, clay tiles</figcaption></figure>
-      <figure><img loading="lazy" src="https://www.dreroofingltd.com/images/slate-roof.webp" alt="New slate roof"><figcaption>Natural slate re-roof</figcaption></figure>
-      <figure><img loading="lazy" src="https://www.dreroofingltd.com/images/grey-slate-roof.webp" alt="Grey slate roof"><figcaption>Grey slate, ridge re-bedded</figcaption></figure>
-      <figure><img loading="lazy" src="https://www.dreroofingltd.com/images/new-build.webp" alt="New build roof"><figcaption>New build, full roof</figcaption></figure>
+      <figure><img loading="lazy" src="https://www.dreroofingltd.com/images/brown-tiles.webp" alt="New brown tiled pitched roof"><figcaption>Full strip and re-tile</figcaption></figure>
+      <figure><img loading="lazy" src="https://www.dreroofingltd.com/images/slate-roof.webp" alt="New slate roof"><figcaption>Natural slate</figcaption></figure>
+      <figure><img loading="lazy" src="https://www.dreroofingltd.com/images/grey-slate-roof.webp" alt="Grey slate roof"><figcaption>Slate, ridge re-bedded</figcaption></figure>
+      <figure><img loading="lazy" src="https://www.dreroofingltd.com/images/new-build.webp" alt="New build roof"><figcaption>New build</figcaption></figure>
       <figure><img loading="lazy" src="https://www.dreroofingltd.com/images/rubber-roof.webp" alt="Rubber flat roof"><figcaption>Rubber flat roof</figcaption></figure>
-      <figure><img loading="lazy" src="https://www.dreroofingltd.com/images/chimney.webp" alt="Chimney repointing and leadwork"><figcaption>Chimney rebuild and leadwork</figcaption></figure>
+      <figure><img loading="lazy" src="https://www.dreroofingltd.com/images/chimney.webp" alt="Chimney repointing and leadwork"><figcaption>Chimney and leadwork</figcaption></figure>
       <figure><img loading="lazy" src="https://www.dreroofingltd.com/images/roof-with-window.webp" alt="Roof with velux window"><figcaption>Re-roof with roof windows</figcaption></figure>
-      <figure><img loading="lazy" src="https://www.dreroofingltd.com/images/solar-panels.webp" alt="Roof with solar panels"><figcaption>Re-roof around solar array</figcaption></figure>
+      <figure><img loading="lazy" src="https://www.dreroofingltd.com/images/solar-panels.webp" alt="Roof with solar panels"><figcaption>Worked around the solar</figcaption></figure>
     </div>
   </div>
 </section>
@@ -310,9 +342,9 @@ footer a:hover{color:var(--gold)}
 <section id="reviews">
   <div class="wrap">
     <div class="sec-head">
-      <div class="eyebrow">What customers say</div>
-      <h2>Reviewed by the people whose roofs we did</h2>
-      <p>Comments below are taken from DRE Roofing's published customer reviews.</p>
+      <div class="eyebrow">What people say</div>
+      <h2>Straight from the customers</h2>
+      <p>All taken from DRE Roofing's published reviews.</p>
     </div>
     <div class="revs">
       <div class="rev">
@@ -353,8 +385,8 @@ footer a:hover{color:var(--gold)}
   <div class="wrap">
     <div class="sec-head">
       <div class="eyebrow">Where we work</div>
-      <h2>Covering Bristol, Yate and the surrounding areas</h2>
-      <p>Based in Kingswood on the edge of Bristol. For larger projects we travel further afield across the South West.</p>
+      <h2>Bristol, Yate and round about</h2>
+      <p>We're based in Kingswood. For bigger jobs we'll travel further out.</p>
     </div>
     <div class="area-grid">
       <span><span class="iconify" data-icon="mdi:map-marker"></span>Bristol</span>
@@ -375,17 +407,17 @@ footer a:hover{color:var(--gold)}
 
 <section id="faq">
   <div class="wrap">
-    <div class="sec-head" style="margin:0 auto 44px;text-align:center">
-      <div class="eyebrow">Good to know</div>
-      <h2>Common questions</h2>
+    <div class="sec-head" style="margin:0 auto 40px;text-align:center">
+      <div class="eyebrow">Questions we get asked</div>
+      <h2>Bits worth knowing</h2>
     </div>
     <div class="faq">
-      <div class="q"><button>How quickly can you come out and quote?</button><div class="a"><p>Most quotes are booked within a couple of working days and the written price follows within 24 hours of the visit. For an active leak we aim to get someone out the same day where we can.</p></div></div>
-      <div class="q"><button>Do you charge for a quote?</button><div class="a"><p>No. Quotes and roof inspections are free with no obligation. You get a fixed written price, not a rough figure over the phone.</p></div></div>
-      <div class="q"><button>What does the 10-year guarantee actually cover?</button><div class="a"><p>It covers our workmanship on the job we completed. Materials carry their own manufacturer warranty on top. Everything is set out in writing on your quote.</p></div></div>
-      <div class="q"><button>Do you handle the scaffolding?</button><div class="a"><p>Yes. Scaffolding, skips, permits and the tidy-up are arranged by us and priced into the quote so there are no surprise extras.</p></div></div>
-      <div class="q"><button>Can I spread the cost of a bigger job?</button><div class="a"><p>Yes. We offer flexible finance through Ideal4Finance, so a full re-roof can be paid monthly rather than in one go. We can talk through the options when we quote.</p></div></div>
-      <div class="q"><button>Are you insured and accredited?</button><div class="a"><p>We carry employer and public liability insurance, our team is health and safety trained, and we are approved by both the Federation of Master Builders and Checkatrade.</p></div></div>
+      <div class="q"><button>How fast can you come and look?</button><div class="a"><p>Usually within a couple of working days, and you get the written price within 24 hours of us being there. If it's actively coming through the ceiling we'll try to get out the same day.</p></div></div>
+      <div class="q"><button>Do you charge to quote?</button><div class="a"><p>No. Looking at it and pricing it costs you nothing. You get a fixed price in writing, not a rough figure guessed over the phone.</p></div></div>
+      <div class="q"><button>What does the 10 year guarantee cover?</button><div class="a"><p>Our workmanship on the job we did. The materials have their own manufacturer warranty on top of that. It's all written on your quote so there's nothing to argue about later.</p></div></div>
+      <div class="q"><button>Who sorts the scaffolding?</button><div class="a"><p>We do. Scaffold, skip, permits and clearing up are all arranged by us and priced into the job. No extras landing on you halfway through.</p></div></div>
+      <div class="q"><button>Can I pay monthly?</button><div class="a"><p>Yes, through Ideal4Finance. A full re-roof can be spread rather than paid in one lump. We'll go through the options when we price it.</p></div></div>
+      <div class="q"><button>Are you insured?</button><div class="a"><p>Employer and public liability, both in place. The lads are health and safety trained, and we're approved by the Federation of Master Builders and Checkatrade.</p></div></div>
     </div>
   </div>
 </section>
@@ -394,46 +426,46 @@ footer a:hover{color:var(--gold)}
   <div class="wrap qgrid">
     <div>
       <div class="eyebrow">Free, no obligation</div>
-      <h2>Tell us about the roof</h2>
-      <p class="lede">Fill this in and you get a written quote back within 24 hours. If it is an emergency, call instead and we will pick up between 7am and 7pm, Monday to Saturday.</p>
+      <h2>Tell us what the roof's doing</h2>
+      <p class="lede">Fill this in and you'll have a written price inside 24 hours. If water's coming in right now, ring instead. Someone picks up between 7am and 7pm, Monday to Saturday.</p>
       <ul class="qpts">
-        <li><span class="iconify" data-icon="mdi:clock-fast"></span><span><b>24-hour turnaround</b> on written quotes.</span></li>
-        <li><span class="iconify" data-icon="mdi:camera-outline"></span><span><b>Send a photo</b> of the problem and we can often price it before we visit.</span></li>
-        <li><span class="iconify" data-icon="mdi:cash-off"></span><span><b>No call-out fee</b> and no pressure to book on the spot.</span></li>
-        <li><span class="iconify" data-icon="mdi:whatsapp"></span><span><b>Prefer WhatsApp?</b> Message 07399 430178 with a photo and postcode.</span></li>
+        <li><span class="iconify" data-icon="mdi:clock-fast"></span><span><b>Price back in 24 hours,</b> in writing.</span></li>
+        <li><span class="iconify" data-icon="mdi:camera-outline"></span><span><b>Send a photo</b> and we can often price it without coming out.</span></li>
+        <li><span class="iconify" data-icon="mdi:cash-off"></span><span><b>No call out fee,</b> and nobody pushing you to sign there and then.</span></li>
+        <li><span class="iconify" data-icon="mdi:whatsapp"></span><span><b>WhatsApp works too.</b> Photo and postcode to 07399 430178.</span></li>
       </ul>
-      <div style="margin-top:26px;padding-top:24px;border-top:1px solid var(--line);font-size:15px;color:var(--grey)">
+      <div style="margin-top:24px;padding-top:22px;border-top:1px solid var(--line);font-size:15px;color:var(--grey)">
         <b style="color:var(--ink)">DRE Roofing Ltd</b><br>
         339 Two Mile Hill Road, Kingswood, Bristol, BS15 1AN<br>
-        Open 7am to 7pm, Monday to Saturday
+        7am to 7pm, Monday to Saturday
       </div>
     </div>
-    <form id="qform" novalidate>
-      <h3>Get my free quote</h3>
-      <div class="fsub">Takes about 40 seconds. We reply within 24 hours.</div>
+    <form class="qform" id="qform" novalidate>
+      <h3>Get a price</h3>
+      <div class="osub">30 seconds. We come back inside 24 hours.</div>
       <div class="frow">
-        <div class="fld"><label for="fn">Your name</label><input id="fn" name="name" type="text" required placeholder="Jane Smith"></div>
-        <div class="fld"><label for="fp">Phone</label><input id="fp" name="phone" type="tel" required placeholder="07000 000000"></div>
+        <div class="fld"><label for="fn">Name</label><input id="fn" type="text" required placeholder="Jane Smith"></div>
+        <div class="fld"><label for="fp">Phone</label><input id="fp" type="tel" required placeholder="07000 000000"></div>
       </div>
       <div class="frow">
-        <div class="fld"><label for="fe">Email</label><input id="fe" name="email" type="email" placeholder="jane@email.com"></div>
-        <div class="fld"><label for="fpc">Postcode</label><input id="fpc" name="postcode" type="text" required placeholder="BS15"></div>
+        <div class="fld"><label for="fe">Email</label><input id="fe" type="email" placeholder="jane@email.com"></div>
+        <div class="fld"><label for="fpc">Postcode</label><input id="fpc" type="text" required placeholder="BS15"></div>
       </div>
-      <div class="fld"><label for="fj">What do you need?</label>
-        <select id="fj" name="job">
-          <option>Roof repair</option>
-          <option>Full re-roof / new pitched roof</option>
-          <option>New flat roof</option>
-          <option>Emergency leak (urgent)</option>
+      <div class="fld"><label for="fj">What's up?</label>
+        <select id="fj">
+          <option>It's leaking</option>
+          <option>Tiles off / storm damage</option>
+          <option>Need a whole new roof</option>
+          <option>Flat roof</option>
           <option>Chimney or leadwork</option>
-          <option>Fascias, soffits or guttering</option>
-          <option>Not sure, need an inspection</option>
+          <option>Gutters, fascias, soffits</option>
+          <option>Not sure, need a look</option>
         </select>
       </div>
-      <div class="fld"><label for="fd">Anything else we should know?</label><textarea id="fd" name="detail" placeholder="Water coming through the back bedroom ceiling after the storm last week."></textarea></div>
-      <button class="btn btn-gold" type="submit"><span class="iconify" data-icon="mdi:send"></span>Send My Details</button>
-      <div class="fok" id="fok">Thanks. In the live version this lands straight on the phone as a text and email alert, and the customer gets an instant confirmation.</div>
-      <div class="fnote">Demo form. Nothing is submitted or stored.</div>
+      <div class="fld"><label for="fd">Anything else?</label><textarea id="fd" placeholder="Water coming through the back bedroom ceiling since the storm last week."></textarea></div>
+      <button class="btn btn-gold" type="submit"><span class="iconify" data-icon="mdi:send"></span>Send It Over</button>
+      <div class="fok" id="fok">Got it. On the live site this pings Ash's phone as a text straight away, and you'd get a message back confirming we've had it.</div>
+      <div class="fnote">Demo form. Nothing is sent or stored.</div>
     </form>
   </div>
 </section>
@@ -443,7 +475,7 @@ footer a:hover{color:var(--gold)}
     <div class="fgrid">
       <div>
         <img src="https://www.dreroofingltd.com/images/dre-roofing-white.webp" alt="DRE Roofing Ltd">
-        <p>Family-run roofing contractor covering Bristol, Yate and the surrounding areas since 2017. FMB and Checkatrade approved.</p>
+        <p>Family run roofers covering Bristol, Yate and the surrounding areas since 2017. FMB and Checkatrade approved.</p>
       </div>
       <div>
         <h4>Services</h4>
@@ -452,7 +484,7 @@ footer a:hover{color:var(--gold)}
           <li><a href="#services">Flat roofs</a></li>
           <li><a href="#services">Emergency repairs</a></li>
           <li><a href="#services">Chimneys &amp; leadwork</a></li>
-          <li><a href="#services">Fascias &amp; soffits</a></li>
+          <li><a href="#services">Gutters &amp; fascias</a></li>
         </ul>
       </div>
       <div>
@@ -495,9 +527,11 @@ document.querySelectorAll('.q button').forEach(function(b){
     if(!open){q.classList.add('on');a.style.maxHeight=a.scrollHeight+'px';}
   });
 });
-document.getElementById('qform').addEventListener('submit',function(e){
-  e.preventDefault();
-  document.getElementById('fok').style.display='block';
+[['heroform','hok'],['qform','fok']].forEach(function(p){
+  document.getElementById(p[0]).addEventListener('submit',function(e){
+    e.preventDefault();
+    document.getElementById(p[1]).style.display='block';
+  });
 });
 </script>
 </body>
